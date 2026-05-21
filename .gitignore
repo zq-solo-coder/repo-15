@@ -33,3 +33,7 @@ screenshot
 build
 *.local
 stats*
+
+# Build artifacts
+.pnpm-store
+dist
